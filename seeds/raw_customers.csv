@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,created_at
+1,Ana,Souza,ana.souza@email.com,2026-01-10
+2,Bruno,Lima,bruno.lima@email.com,2026-02-05
+3,Carla,Oliveira,carla.oliveira@email.com,2026-03-12

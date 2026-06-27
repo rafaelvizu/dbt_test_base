@@ -1,0 +1,22 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+
+# Local environment files
+.env
+.env.*
+
+# dbt artifacts and dependencies
+logs/
+target/
+dbt_packages/
+dbt_modules/
+
+# Common virtualenv folders
+.venv/
+venv/
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/

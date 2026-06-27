@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: Clientes normalizados a partir do seed bruto.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+  
+  - name: stg_sales
+    description: Vendas normalizadas a partir do seed bruto
+    columns:
+      - name: sale_id
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_customers
+    description: Dimensão de clientes para consumo analítico.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: f_sales
+    description: Fato de vendas para consumo analítico.
+    columns:
+      - name: "sale_id"
+        tests:
+          - not_null
+          - unique
+
+seeds:
+  - name: raw_customers
+    description: Seed inicial de clientes para testes locais.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique 
+          
+  - name: raw_sales
+    description: Seed inicial de vendas para testes locais.
+    columns:
+      - name: sale_id
+        tests:
+          - not_null
+          - unique
